@@ -341,7 +341,8 @@ romm-fast-scan/
 │   │   └── prepatched/          Pre-patched handlers, one per known RomM version
 │   │       ├── 4.9.2.py
 │   │       ├── 5.0.0-alpha.2.py
-│   │       └── 5.0.0.py
+│   │       ├── 5.0.0.py
+│   │       └── 5.1.0.py
 │   ├── start.sh                 Container entrypoint wrapper (core plugin file)
 │   ├── roms_handler.patch       Minimal unified diff applied at boot
 │   └── known_sha256.txt         Maps each known roms_handler.py SHA → pre-patched file
